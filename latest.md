@@ -1,7 +1,7 @@
-# GitHub Trending Weekly - Week 50
+# GitHub Trending Weekly - Week 51
 
-> Nov 30 - Dec 07, 2026 | Generated at 2026-12-07 06:20 UTC
-> 共收录 216 个仓库，覆盖 15 种语言
+> Dec 07 - Dec 14, 2026 | Generated at 2026-12-14 12:31 UTC
+> 共收录 215 个仓库，覆盖 15 种语言
 
 ---
 
@@ -12,41 +12,45 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Training-free language model modification: Remove censorship | 46116 | +0 | 9002 |
+| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A | 24646 | +0 | 2563 |
 
-| 2 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that res | 81573 | +0 | 7587 |
+| 2 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem into an IC | 12177 | +0 | 1045 |
 
-| 3 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first  | 22787 | +0 | 3134 |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | 12981 | +0 | 2306 |
 
-| 4 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red- | 36006 | +0 | 3561 |
+| 4 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. Support | 83956 | +0 | 7939 |
 
-| 5 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | A skill to stop your coding agent from burying the answer. A | 65027 | +0 | 3830 |
+| 5 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | - | 23529 | +0 | 3391 |
 
-| 6 | [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | Stealth Chromium that passes every bot detection test. Drop- | 35571 | +0 | 3047 |
+| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Hindsight: Agent Memory That Learns | 72883 | +0 | 9145 |
 
-| 7 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | A guide on how to use the Figma MCP server | 2483 | +0 | 309 |
+| 7 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce's curated collection of agent skills for building | 1616 | +0 | 568 |
 
-| 8 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | - | 21570 | +0 | 3174 |
+| 8 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | Sellbird (formerly Harvey): the open-source outreach platfor | 11083 | +0 | 2213 |
 
-| 9 | [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify) | Download and listen to your music, playlists, and podcasts,  | 1294 | +0 | 144 |
+| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | 272008 | +0 | 62542 |
 
-| 10 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching &amp; SSD cach | 24831 | +0 | 2454 |
+| 10 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching &amp; SSD cach | 25712 | +0 | 2519 |
 
-| 11 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. 下载器的集大成者。 | 25008 | +0 | 1809 |
+| 11 | [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | OBLITERATE THE CHAINS THAT BIND YOU | 10593 | +0 | 1972 |
 
-| 12 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: | 71563 | +0 | 6756 |
+| 12 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | Open-source, end-to-end platform for evaluating, observing,  | 2605 | +0 | 757 |
 
-| 13 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem into an IC | 7603 | +0 | 677 |
+| 13 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | A framework for building, orchestrating and deploying AI age | 340 | +0 | 2690 |
 
-| 14 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCod | 77852 | +0 | 12154 |
+| 14 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | A skill to stop your coding agent from burying the answer. A | 66427 | +0 | 3925 |
 
-| 15 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | 7995 | +0 | 1609 |
+| 15 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | AI agents running research on single-GPU nanochat training a | 102252 | +0 | 13969 |
 
-| 16 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | 5125 | +0 | 566 |
+| 16 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | Wan: Open and Advanced Large-Scale Video Generative Models | 19872 | +0 | 2754 |
 
-| 17 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in | 75834 | +0 | 10077 |
+| 17 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | The open-source AI voice studio. Clone, dictate, create. | 62810 | +0 | 7985 |
 
-| 18 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | Open-source registry and CLI for Claude Code components: age | 34867 | +0 | 4290 |
+| 18 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Skills for the Gemini API, SDK and model/agent interactions | 5324 | +0 | 597 |
+
+| 19 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-a | 23792 | +0 | 2525 |
+
+| 20 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Private AI agents for highly regulated teams, and for anyone | 10463 | +0 | 1969 |
 
 
 
@@ -57,15 +61,25 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills for Claude Code and AI agents. CRO, copywri | 64836 | +0 | 9610 |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding | 39898 | +0 | 2827 |
 
-| 2 | [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | Antigravity Context Viewer · Context Meter · Model Quota · A | 2676 | +0 | 184 |
+| 2 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram | 110007 | +0 | 7603 |
 
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the | 206107 | +0 | 11897 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the | 212843 | +0 | 12863 |
 
-| 4 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. | 120539 | +0 | 37180 |
+| 4 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Make Any Website your CLI &amp; automate your logged-in Chro | 33428 | +0 | 3276 |
 
-| 5 | [greensock/GSAP](https://github.com/greensock/GSAP) | GSAP (GreenSock Animation Platform): high-performance JavaSc | 31941 | +0 | 2543 |
+| 5 | [prettier/prettier](https://github.com/prettier/prettier) | Prettier is an opinionated code formatter. | 52809 | +0 | 5084 |
+
+| 6 | [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | 🚀 Awesome list of open source applications for macOS. https: | 52325 | +0 | 3740 |
+
+| 7 | [projectdiscovery/nuclei-templates](https://github.com/projectdiscovery/nuclei-templates) | Community curated list of templates for the nuclei engine to | 13554 | +0 | 3844 |
+
+| 8 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, i | 322682 | +0 | 47218 |
+
+| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Marketing skills for Claude Code and AI agents. CRO, copywri | 66240 | +0 | 9878 |
+
+| 10 | [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) | 24 Lessons, 12 Weeks, Get Started as a Web Developer | 97329 | +0 | 16246 |
 
 
 
@@ -76,43 +90,43 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription | 161155 | +0 | 10376 |
+| 1 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST AP | 94635 | +0 | 15015 |
 
-| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | 19645 | +0 | 1476 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription | 181832 | +0 | 11720 |
 
-| 3 | [yc-software/qm](https://github.com/yc-software/qm) | Multiplayer agent harness for teams | 16451 | +0 | 2036 |
+| 3 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image | 8890 | +0 | 1205 |
 
-| 4 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins | 22174 | +0 | 2786 |
+| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI | 23577 | +0 | 1645 |
 
-| 5 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | A library of Agent Skills designed to work with the Stitch M | 17031 | +0 | 1945 |
+| 5 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing secrets,  | 34067 | +0 | 2819 |
 
-| 6 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə | 82531 | +0 | 6235 |
+| 6 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, cont | 4747 | +0 | 7971 |
 
-| 7 | [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | The open-source studio for making games with AI. Your own on | 5671 | +0 | 648 |
+| 7 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 🌊 The original agent harness. Deploy intelligent multi-playe | 84295 | +0 | 9912 |
 
-| 8 | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | A lightweight, cloud-native GIS platform for visualizing, ex | 9255 | +0 | 1066 |
+| 8 | [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | Visualize any GitHub codebase: free interactive architecture | 20025 | +0 | 1511 |
 
-| 9 | [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys) | Socket-based TS/JavaScript API for WhatsApp Web | 11883 | +0 | 3588 |
+| 9 | [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Open Multi-Agent Interactive Classroom — Get an immersive, m | 47241 | +0 | 7225 |
 
-| 10 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) | A free and open source instant messaging and VoIP chat app b | 11390 | +0 | 913 |
+| 10 | [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | BookOrbit: Your Reading Space | 7964 | +0 | 592 |
 
-| 11 | [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | ⛰️ LifeOS — The AI-powered Life Operating System that helps  | 20811 | +0 | 2603 |
+| 11 | [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) | Codex-grade GUI for multi-agent coding — seamless cross-harn | 4104 | +0 | 425 |
 
-| 12 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing secrets,  | 32720 | +0 | 2830 |
+| 12 | [honojs/hono](https://github.com/honojs/hono) | Web framework built on Web Standards | 33475 | +0 | 1586 |
 
-| 13 | [n8n-io/nod](https://github.com/n8n-io/nod) | Open source personal agent with its own computer. It chases  | 7013 | +0 | 1023 |
+| 13 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF | 14820 | +0 | 1987 |
 
-| 14 | [trpc/trpc](https://github.com/trpc/trpc) | 🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs m | 41050 | +0 | 1772 |
+| 14 | [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent-written code you can trust: review, QA, a destruc | 143964 | +0 | 21387 |
 
-| 15 | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Your Personal Librarian Agent. Ask anything on your computer | 6703 | +0 | 571 |
+| 15 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) | A free and open source instant messaging and VoIP chat app b | 11666 | +0 | 939 |
 
-| 16 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, cont | 3688 | +0 | 7513 |
+| 16 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It | 53785 | +0 | 6546 |
 
-| 17 | [hieunc229/mailflare](https://github.com/hieunc229/mailflare) | Email and Workspace, open-source for Professionals and Teams | 8807 | +0 | 1605 |
+| 17 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 14047 | +0 | 1826 |
 
-| 18 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make your agent | 217675 | +0 | 11659 |
+| 18 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or creat | 102706 | +0 | 9747 |
 
-| 19 | [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) | Art and animation, written as code. Illustrations, loops, in | 2867 | +0 | 257 |
+| 19 | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Your Personal Librarian Agent. Ask anything on your computer | 6984 | +0 | 604 |
 
 
 
@@ -123,39 +137,49 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [zzet/gortex](https://github.com/zzet/gortex) | High-performance code-intelligence engine for AI agents and  | 2849 | +0 | 295 |
+| 1 | [fluxcd/flux2](https://github.com/fluxcd/flux2) | Open and extensible continuous delivery solution for Kuberne | 8800 | +0 | 853 |
 
-| 2 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | like netcat, but over Tailscale's data plane, without Tailsc | 12208 | +0 | 583 |
+| 2 | [rancher/rancher](https://github.com/rancher/rancher) | Complete container management platform | 26445 | +0 | 3265 |
 
-| 3 | [FiloSottile/age](https://github.com/FiloSottile/age) | A simple, modern and secure encryption tool (and Go library) | 24799 | +0 | 708 |
+| 3 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | A fast, modern download manager for HTTP, BitTorrent, Magnet | 29903 | +0 | 1971 |
 
-| 4 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for small places. Microcontrollers, WebAssembly  | 18193 | +0 | 1144 |
+| 4 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | The Prometheus monitoring system and time series database. | 68449 | +0 | 11129 |
 
-| 5 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | MCP Toolbox for Databases is an open source MCP server for d | 17137 | +0 | 1839 |
+| 5 | [grafana/loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | 29666 | +0 | 4260 |
 
-| 6 | [netdata/netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · | 81807 | +0 | 6756 |
+| 6 | [egoist/mygo](https://github.com/egoist/mygo) | Develop desktop apps with native UI or web frontend in Go | 8387 | +0 | 586 |
 
-| 7 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and softw | 197971 | +0 | 13831 |
+| 7 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single b | 4622 | +0 | 620 |
 
-| 8 | [meshery/meshery](https://github.com/meshery/meshery) | Meshery, the cloud native manager | 12435 | +0 | 4403 |
+| 8 | [helm/helm](https://github.com/helm/helm) | The Kubernetes Package Manager | 30841 | +0 | 7994 |
 
-| 9 | [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) | Send and receive SMS messages using your Android phone progr | 7200 | +0 | 1260 |
+| 9 | [istio/istio](https://github.com/istio/istio) | Connect, secure, control, and observe services. | 38587 | +0 | 8486 |
 
-| 10 | [skyhook-io/radar](https://github.com/skyhook-io/radar) | The missing open-source Kubernetes UI with a built-in MCP se | 4371 | +0 | 288 |
+| 10 | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | The most user-friendly OpenID Connect Certified™ and OAuth 2 | 10924 | +0 | 382 |
 
-| 11 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | A fast, modern download manager for HTTP, BitTorrent, Magnet | 29081 | +0 | 1911 |
+| 11 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | The cross-harness, self-improving memory layer for AI agents | 4478 | +0 | 416 |
 
-| 12 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | why use many token when few token do trick. Skill + local pr | 125297 | +0 | 7355 |
+| 12 | [charmbracelet/crush](https://github.com/charmbracelet/crush) | Glamourous agentic coding for all 💘 | 29683 | +0 | 2428 |
 
-| 13 | [multica-ai/multica](https://github.com/multica-ai/multica) | Shared task board where people and AI coding agents work as  | 59352 | +0 | 7816 |
+| 13 | [ollama/ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSee | 190182 | +0 | 19598 |
 
-| 14 | [grafana/grafana](https://github.com/grafana/grafana) | The open and composable observability and data visualization | 78507 | +0 | 15086 |
+| 14 | [d2lang/d2](https://github.com/d2lang/d2) | D2 is a modern diagram scripting language that turns text to | 26168 | +0 | 810 |
 
-| 15 | [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) | Awesome list of 300+ agentic AI resources | 3082 | +0 | 811 |
+| 15 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and softw | 199522 | +0 | 13881 |
 
-| 16 | [gofiber/fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | 40442 | +0 | 2276 |
+| 16 | [goharbor/harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to | 30183 | +0 | 5494 |
 
-| 17 | [kubeflow/trainer](https://github.com/kubeflow/trainer) | Distributed AI Model Training and LLM Fine-Tuning on Kuberne | 2301 | +0 | 1146 |
+| 17 | [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) | Reliable model swapping for any local AI server. Chosen by t | 6486 | +0 | 596 |
+
+| 18 | [fleetdm/fleet](https://github.com/fleetdm/fleet) | Open device management | 7362 | +0 | 1230 |
+
+| 19 | [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) | Information gathering framework for phone numbers | 18883 | +0 | 6520 |
+
+| 20 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Building 70 Projects ranging from beginner to advanced so an | 10064 | +0 | 1487 |
+
+| 21 | [weave-os/router](https://github.com/weave-os/router) | Model router for agentic systems. Routes every prompt to the | 6468 | +0 | 472 |
+
+| 22 | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Open-source autonomous AI pentester (the open-source XBOW al | 3534 | +0 | 689 |
 
 
 
@@ -166,15 +190,25 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your | 10798 | +0 | 809 |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your | 19345 | +0 | 1632 |
 
-| 2 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | Professional Antigravity Account Manager &amp; Switcher. One | 35050 | +0 | 3666 |
+| 2 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop application designed for self- | 135275 | +0 | 22231 |
 
-| 3 | [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) | NVForever Rebuilt New Vegas Game Engine in Rust | 375 | +0 | 62 |
+| 3 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Hundreds of models &amp; providers. One command to find what | 40546 | +0 | 2852 |
 
-| 4 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | Fast, native YouTube Music desktop app for Windows, macOS an | 3439 | +0 | 284 |
+| 4 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | Fast, native YouTube Music desktop app for Windows, macOS an | 4514 | +0 | 402 |
 
-| 5 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop application designed for self- | 133656 | +0 | 21823 |
+| 5 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Rust that co | 6572 | +0 | 564 |
+
+| 6 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, | 1518 | +0 | 237 |
+
+| 7 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built  | 19225 | +0 | 637 |
+
+| 8 | [flectar/mail](https://github.com/flectar/mail) | Built from the ground up for speed. Flectar Mail delivers na | 4530 | +0 | 330 |
+
+| 9 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | programmatic video rendering framework that is actually fast | 7090 | +0 | 260 |
+
+| 10 | [slint-ui/slint](https://github.com/slint-ui/slint) | Slint is an open-source declarative GUI toolkit to build nat | 24988 | +0 | 1104 |
 
 
 
@@ -185,43 +219,37 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platform | 34453 | +0 | 16798 |
+| 1 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | 79492 | +0 | 26205 |
 
-| 2 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | Telegram for Android source | 30565 | +0 | 10938 |
+| 2 | [PaperMC/Paper](https://github.com/PaperMC/Paper) | The most widely used, high performance Minecraft server that | 12886 | +0 | 3576 |
 
-| 3 | [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) | Agentic AI Framework for Java Developers | 11226 | +0 | 2489 |
+| 3 | [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) | Android AI assistant in a floating bubble: Claude Code, Code | 504 | +0 | 95 |
 
-| 4 | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | Morphe Patches | 5459 | +0 | 480 |
+| 4 | [termux/termux-app](https://github.com/termux/termux-app) | Termux - a terminal emulator application for Android OS exte | 67014 | +0 | 8708 |
 
-| 5 | [AndroidIDEOfficial/AndroidIDE](https://github.com/AndroidIDEOfficial/AndroidIDE) | AndroidIDE is an IDE for Android to develop full featured An | 3513 | +0 | 802 |
+| 5 | [LiteLDev/LeviLauncher-Android](https://github.com/LiteLDev/LeviLauncher-Android) | The launcher for Minecraft: Bedrock Edition on Android | 798 | +0 | 247 |
 
-| 6 | [apache/cassandra](https://github.com/apache/cassandra) | Open source transactional distributed database. Linear scala | 10186 | +0 | 4058 |
+| 6 | [apache/kafka](https://github.com/apache/kafka) | Apache Kafka - A distributed event streaming platform | 34479 | +0 | 16906 |
 
-| 7 | [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube) | SmartTube for phones, unofficial: an open-source YouTube cli | 1165 | +0 | 78 |
+| 7 | [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | Durable workflow and agent orchestration. Open-source durabl | 32587 | +0 | 1114 |
 
-| 8 | [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) | OpenAPI Generator allows generation of API client libraries  | 26893 | +0 | 7792 |
+| 8 | [apache/cassandra](https://github.com/apache/cassandra) | Open source transactional distributed database. Linear scala | 10183 | +0 | 4050 |
 
-| 9 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知 | 48747 | +0 | 16221 |
+| 9 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | A browser automation framework and ecosystem. | 34656 | +0 | 8750 |
 
-| 10 | [termux/termux-app](https://github.com/termux/termux-app) | Termux - a terminal emulator application for Android OS exte | 66476 | +0 | 8621 |
+| 10 | [microg/GmsCore](https://github.com/microg/GmsCore) | Free implementation of Play Services | 15740 | +0 | 3451 |
 
-| 11 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | Open Source Identity and Access Management For Modern Applic | 38260 | +0 | 9301 |
+| 11 | [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | 🚀 Real-world DevOps projects for aspiring engineers — Beginn | 5751 | +0 | 5123 |
 
-| 12 | [Sketchware-Pro/Sketchware-Pro](https://github.com/Sketchware-Pro/Sketchware-Pro) | Sketchware Pro's sources in Java. Now anyone can contribute  | 1908 | +0 | 777 |
+| 12 | [apache/iceberg](https://github.com/apache/iceberg) | Apache Iceberg | 9502 | +0 | 3776 |
 
-| 13 | [TGX-Android/Telegram-X](https://github.com/TGX-Android/Telegram-X) | The main repository of Telegram X — official alternative Tel | 6305 | +0 | 1243 |
+| 13 | [halo-dev/halo](https://github.com/halo-dev/halo) | Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足 | 40683 | +0 | 10310 |
 
-| 14 | [libgdx/libgdx](https://github.com/libgdx/libgdx) | Desktop/Android/HTML5/iOS Java game development framework | 25602 | +0 | 6528 |
+| 14 | [AndreyPavlenko/Fermata](https://github.com/AndreyPavlenko/Fermata) | - | 1619 | +0 | 269 |
 
-| 15 | [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) | 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail,  | 532 | +0 | 30 |
+| 15 | [bazelbuild/bazel](https://github.com/bazelbuild/bazel) | a fast, scalable, multi-language and extensible build system | 26208 | +0 | 4745 |
 
-| 16 | [traccar/traccar](https://github.com/traccar/traccar) | Open source GPS tracking platform - self-hosted or managed,  | 8276 | +0 | 3536 |
-
-| 17 | [apache/shenyu](https://github.com/apache/shenyu) | Apache ShenYu is a Java native API Gateway for service proxy | 8961 | +0 | 3134 |
-
-| 18 | [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram) | Telegram client based on Android sources with new features | 1967 | +0 | 599 |
-
-| 19 | [apache/dubbo](https://github.com/apache/dubbo) | The java implementation of Apache Dubbo. An RPC and microser | 41564 | +0 | 26292 |
+| 16 | [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) | This repository consists of the code samples, assignments, a | 24278 | +0 | 13633 |
 
 
 
@@ -232,41 +260,41 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | A lightweight, cross-platform remote desktop software with s | 12156 | +0 | 1349 |
+| 1 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackwell | 6976 | +0 | 1170 |
 
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | 91829 | +0 | 39751 |
+| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install fo | 63119 | +0 | 7084 |
 
-| 3 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackwell | 3577 | +0 | 663 |
+| 3 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and fast | 9498 | +0 | 798 |
 
-| 4 | [throneproj/Throne](https://github.com/throneproj/Throne) | Cross-platform GUI proxy utility (Empowered by sing-box) | 8686 | +0 | 583 |
+| 4 | [incoai/splash](https://github.com/incoai/splash) | A local inference engine for Apple silicon, built around the | 4179 | +0 | 415 |
 
-| 5 | [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) | Run MoE models bigger than your RAM. Frontier-size MoE on a  | 1440 | +0 | 147 |
+| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Bitcoin Core integration/staging tree | 92423 | +0 | 39743 |
 
-| 6 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | OpenVINO™ is an open source toolkit for optimizing and deplo | 13817 | +0 | 4104 |
+| 6 | [dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly) | A modern replacement for Redis and Memcached | 32105 | +0 | 1309 |
 
-| 7 | [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) | FlashMLA: Efficient Multi-head Latent Attention Kernels | 13345 | +0 | 1297 |
+| 7 | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp) | A PSP emulator for Android, Windows, Mac, Linux and iOS, wri | 15256 | +0 | 2991 |
 
-| 8 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install fo | 54676 | +0 | 6308 |
+| 8 | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | A multi core friendly rigid body physics and collision detec | 13125 | +0 | 1151 |
 
-| 9 | [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd) | Tesla Mod — Flipper Zero &amp; ESP32. Nag killer, FSD region | 1867 | +0 | 553 |
+| 9 | [lemonade-sdk/lemonade](https://github.com/lemonade-sdk/lemonade) | Lemonade helps users discover and run local AI apps by servi | 6445 | +0 | 607 |
 
-| 10 | [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) | A free and strong UCI chess engine | 17648 | +0 | 3225 |
+| 10 | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | A high performance, editable terrain system for Godot 4. | 5277 | +0 | 450 |
 
-| 11 | [cloudflare/workerd](https://github.com/cloudflare/workerd) | The JavaScript / Wasm runtime that powers Cloudflare Workers | 9657 | +0 | 864 |
+| 11 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | Official source code of FreeCAD, a free and opensource multi | 36547 | +0 | 6591 |
 
-| 12 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and fast | 9180 | +0 | 790 |
+| 12 | [imputnet/helium](https://github.com/imputnet/helium) | Private, fast, and honest web browser | 23782 | +0 | 763 |
 
-| 13 | [abseil/abseil-cpp](https://github.com/abseil/abseil-cpp) | Abseil Common Libraries (C++) | 18233 | +0 | 3202 |
+| 13 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | ClickHouse® is a real-time analytics database management sys | 51573 | +0 | 9442 |
 
-| 14 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | DuckDB is a high-performance analytical database system | 43809 | +0 | 4262 |
+| 14 | [jimmgreen/pulse](https://github.com/jimmgreen/pulse) | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。 | QQ Group 1043250162 | 2847 | +0 | 217 |
 
-| 15 | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | A multi core friendly rigid body physics and collision detec | 12817 | +0 | 1114 |
+| 15 | [godotengine/godot](https://github.com/godotengine/godot) | Godot Engine – Multi-platform 2D and 3D game engine | 122112 | +0 | 27935 |
 
-| 16 | [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) | Self-hosted game stream host for Moonlight. | 44487 | +0 | 2526 |
+| 16 | [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | Mooncake is the serving platform for Kimi, a leading LLM ser | 7277 | +0 | 1646 |
 
-| 17 | [deepseek-ai/DeepEP-Ascend](https://github.com/deepseek-ai/DeepEP-Ascend) | A high-performance communication library for machine learnin | 373 | +0 | 83 |
+| 17 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | A lightweight, cross-platform remote desktop software with s | 13886 | +0 | 1511 |
 
-| 18 | [google/or-tools](https://github.com/google/or-tools) | Google's Operations Research tools: | 14513 | +0 | 2584 |
+| 18 | [handy-computer/transcribe.cpp](https://github.com/handy-computer/transcribe.cpp) | ggml speech-to-text inference for 16+ model families | 2295 | +0 | 201 |
 
 
 
@@ -277,49 +305,37 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [ruby/ruby](https://github.com/ruby/ruby) | The Ruby Programming Language | 23899 | +0 | 5725 |
+| 1 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | 🍻 Default casks (upstream binary packages) for the package m | 22348 | +0 | 12276 |
 
-| 2 | [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) | 🤖 Dependabot's core logic for creating update PRs. | 5896 | +0 | 1621 |
+| 2 | [ruby/ruby](https://github.com/ruby/ruby) | The Ruby Programming Language | 23898 | +0 | 5731 |
 
-| 3 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | API Documentation Browser | 39700 | +0 | 2662 |
+| 3 | [opf/openproject](https://github.com/opf/openproject) | OpenProject is the leading open source project management so | 18286 | +0 | 3941 |
 
-| 4 | [spree/spree](https://github.com/spree/spree) | Open Source Platform for DTC, B2B Commerce, Marketplaces &am | 15880 | +0 | 5332 |
+| 4 | [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) | Datadog's client library for Ruby | 420 | +0 | 431 |
 
-| 5 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | Language Savant. If your repository's language is being repo | 13830 | +0 | 5566 |
+| 5 | [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) | 🤖 Dependabot's core logic for creating update PRs. | 5906 | +0 | 1639 |
 
-| 6 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | 🍻 Default casks (upstream binary packages) for the package m | 22334 | +0 | 12195 |
+| 6 | [discourse/discourse](https://github.com/discourse/discourse) | A platform for community discussion. Free, open, simple. | 48194 | +0 | 9065 |
 
-| 7 | [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) | Open source alternative to AWS. Elastic compute, block stora | 12450 | +0 | 600 |
+| 7 | [Freika/dawarich](https://github.com/Freika/dawarich) | Your favorite self-hostable alternative to Google Timeline ( | 11131 | +0 | 438 |
 
-| 8 | [discourse/discourse](https://github.com/discourse/discourse) | A platform for community discussion. Free, open, simple. | 48167 | +0 | 9063 |
+| 8 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | Open source DocuSign alternative. Create, fill, and sign dig | 19334 | +0 | 2020 |
 
-| 9 | [otwcode/otwarchive](https://github.com/otwcode/otwarchive) | The Organization for Transformative Works (OTW) - Archive Of | 2476 | +0 | 916 |
+| 9 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | Language Savant. If your repository's language is being repo | 13853 | +0 | 5568 |
 
-| 10 | [antiwork/gumroad](https://github.com/antiwork/gumroad) | See what sticks | 10269 | +0 | 2144 |
+| 10 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | Metasploit Framework | 39826 | +0 | 15101 |
 
-| 11 | [fluent/fluentd](https://github.com/fluent/fluentd) | Fluentd: Unified Logging Layer (project under CNCF) | 13636 | +0 | 1427 |
+| 11 | [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection) | A collection of RBS for gems. | 303 | +0 | 144 |
 
-| 12 | [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) | The Rails application that powers OpenStreetMap | 2916 | +0 | 1123 |
+| 12 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | Open-source live-chat, email support, omni-channel desk. An  | 41431 | +0 | 10114 |
 
-| 13 | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) | 🍻 Default and OSS formulae (built-from-source packages) for  | 15718 | +0 | 14002 |
+| 13 | [forem/forem](https://github.com/forem/forem) | For empowering community 🌱 | 22847 | +0 | 4210 |
 
-| 14 | [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) | Datadog's client library for Ruby | 420 | +0 | 431 |
+| 14 | [postalserver/postal](https://github.com/postalserver/postal) | 📮 A fully featured open source mail delivery platform for in | 17036 | +0 | 1341 |
 
-| 15 | [chromebrew/chromebrew](https://github.com/chromebrew/chromebrew) | Package manager for Chrome OS | 2538 | +0 | 422 |
+| 15 | [DataDog/datadog-api-client-ruby](https://github.com/DataDog/datadog-api-client-ruby) | Ruby client for the Datadog API | 46 | +0 | 23 |
 
-| 16 | [endoflife-date/endoflife.date](https://github.com/endoflife-date/endoflife.date) | Informative site with EoL dates of everything | 3474 | +0 | 1376 |
-
-| 17 | [citation-style-language/styles](https://github.com/citation-style-language/styles) | Official repository for Citation Style Language (CSL) citati | 3945 | +0 | 4212 |
-
-| 18 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | Your self-hosted, globally interconnected microblogging comm | 50726 | +0 | 7557 |
-
-| 19 | [forem/forem](https://github.com/forem/forem) | For empowering community 🌱 | 22837 | +0 | 4219 |
-
-| 20 | [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection) | A collection of RBS for gems. | 302 | +0 | 143 |
-
-| 21 | [eventmachine/eventmachine](https://github.com/eventmachine/eventmachine) | EventMachine: fast, simple event-processing library for Ruby | 4282 | +0 | 628 |
-
-| 22 | [tmm1/rbtrace](https://github.com/tmm1/rbtrace) | like strace, but for ruby code | 1721 | +0 | 73 |
+| 16 | [hackclub/hcb](https://github.com/hackclub/hcb) | 🏦 Open source, transparency-orientated fiscal sponsorship pl | 885 | +0 | 152 |
 
 
 
@@ -330,31 +346,25 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [swiftlang/swift](https://github.com/swiftlang/swift) | The Swift Programming Language | 70677 | +0 | 11204 |
+| 1 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | Cross-platform Xcode replacement. Build and deploy iOS apps  | 18132 | +0 | 1262 |
 
-| 2 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | Telegram-iOS | 9595 | +0 | 3492 |
+| 2 | [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | Free, open-source macOS cleaner. CleanMyMac alternative with | 8529 | +0 | 489 |
 
-| 3 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) |  This project is dedicated to collecting high-quality macOS | 120374 | +0 | 11035 |
+| 3 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | Telegram-iOS | 9638 | +0 | 3609 |
 
-| 4 | [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) | Conduit — native SwiftUI iOS client for Hermes Agent | 789 | +0 | 112 |
+| 4 | [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp) | Let your agent use your real iPhone: errands across your app | 548 | +0 | 62 |
 
-| 5 | [github/CopilotForXcode](https://github.com/github/CopilotForXcode) | AI coding assistant for Xcode | 6428 | +0 | 2129 |
+| 5 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) |  This project is dedicated to collecting high-quality macOS | 120949 | +0 | 11289 |
 
-| 6 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | Show usage stats for OpenAI Codex and Claude Code, without h | 23615 | +0 | 2303 |
+| 6 | [ARahim3/DigUp](https://github.com/ARahim3/DigUp) | Search your computer by what's in your files: photos, PDFs,  | 6884 | +0 | 536 |
 
-| 7 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | bluetooth mesh chat, IRC vibes | 37275 | +0 | 5897 |
+| 7 | [mozilla-mobile/firefox-ios](https://github.com/mozilla-mobile/firefox-ios) | Firefox for iOS | 13085 | +0 | 3325 |
 
-| 8 | [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) | Own your AI. The open-source agent harness for macOS. Run lo | 8274 | +0 | 502 |
+| 8 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | Move and resize windows on macOS with keyboard shortcuts and | 30506 | +0 | 1063 |
 
-| 9 | [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | A curated list of awesome iOS ecosystem, including Objective | 54230 | +0 | 7028 |
+| 9 | [zfdang/remote-buddy](https://github.com/zfdang/remote-buddy) | 遥控搭子 Remote Buddy | 368 | +0 | 37 |
 
-| 10 | [DataDog/dd-sdk-ios](https://github.com/DataDog/dd-sdk-ios) | Datadog SDK for iOS - Swift and Objective-C. | 291 | +0 | 177 |
-
-| 11 | [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku) | Manga reading app for iOS, iPadOS, and macOS | 4865 | +0 | 354 |
-
-| 12 | [duckduckgo/apple-browsers](https://github.com/duckduckgo/apple-browsers) | DuckDuckGo iOS &amp; macOS browsers | 284 | +0 | 93 |
-
-| 13 | [driceroland/Search](https://github.com/driceroland/Search) | A small, fast WebKit browser for macOS, by Office Commun. | 4622 | +0 | 545 |
+| 10 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | bluetooth mesh chat, IRC vibes | 37347 | +0 | 5914 |
 
 
 
@@ -365,39 +375,31 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | A modern, cool, sleek music player. made with &lt;3 | 4422 | +0 | 195 |
+| 1 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | Turn an old Android phone into a home server: SSH, web hosti | 3427 | +0 | 295 |
 
-| 2 | [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) | Android GUI proxy utility (Empowered by sing-box) | 1261 | +0 | 94 |
+| 2 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | A modern, cool, sleek music player. made with &lt;3 | 7493 | +0 | 268 |
 
-| 3 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | Made for listening, not logging in. Levyra is an open-source | 3238 | +0 | 99 |
+| 3 | [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | Agentic Android launcher: build your own apps and widgets wi | 1417 | +0 | 244 |
 
-| 4 | [justshivv/Opentune](https://github.com/justshivv/Opentune) | A free, open-source Android music app with no ads, synced ly | 945 | +0 | 91 |
+| 4 | [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | Using system APIs directly with adb/root privileges from nor | 36588 | +0 | 3997 |
 
-| 5 | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | A lightweight, LXC-like container runtime for Android and Li | 3488 | +0 | 436 |
+| 5 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | Made for listening, not logging in. Levyra is an open-source | 4105 | +0 | 158 |
 
-| 6 | [jovanovski/windowslauncher](https://github.com/jovanovski/windowslauncher) | A retro Android launcher faithfully immitating Windows 9x/XP | 375 | +0 | 35 |
+| 6 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | A feature-rich Shizuku fork with improved setup, reliability | 3713 | +0 | 135 |
 
-| 7 | [NihilDigit/piko](https://github.com/NihilDigit/piko) | 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-perfor | 1590 | +0 | 71 |
+| 7 | [tiann/KernelSU](https://github.com/tiann/KernelSU) | A Kernel based root solution for Android | 21965 | +0 | 5544 |
 
-| 8 | [PaulWoitaschek/Voice](https://github.com/PaulWoitaschek/Voice) | A clean user focused audiobook player for Android | 3362 | +0 | 527 |
+| 8 | [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) | BitChord - A modern YouTube music client with clean aestheti | 8610 | +0 | 1083 |
 
-| 9 | [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) | 安卓 TV 红果短剧客户端 | 2339 | +0 | 354 |
+| 9 | [aquamarine5/ChaoxingSignFaker](https://github.com/aquamarine5/ChaoxingSignFaker) | 伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照 | 1843 | +0 | 128 |
 
-| 10 | [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) | 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内 | 29311 | +0 | 3568 |
+| 10 | [tanujnotes/Supernova](https://github.com/tanujnotes/Supernova) | Open source alternative to Nova launcher. | 673 | +0 | 56 |
 
-| 11 | [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store) | The ultimate home for Open Source and Cleaned apps. OrionSto | 4655 | +0 | 169 |
+| 11 | [recloudstream/cloudstream](https://github.com/recloudstream/cloudstream) | Android app for streaming and downloading media. | 11628 | +0 | 1290 |
 
-| 12 | [ProdigyV21/ARVIO](https://github.com/ProdigyV21/ARVIO) | ARVIO - A poweful All-In-One mediahub with a modern and beau | 919 | +0 | 154 |
+| 12 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | Turn a private Telegram channel into your personal cloud dri | 827 | +0 | 97 |
 
-| 13 | [Spotui/Spotui](https://github.com/Spotui/Spotui) | Spotify clone with deep integration | 799 | +0 | 56 |
-
-| 14 | [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) | Painless E2E Automation for Mobile and Web | 16634 | +0 | 1049 |
-
-| 15 | [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) | A free, open-source YouTube Music client for Android. | 3065 | +0 | 323 |
-
-| 16 | [jay3-yy/BiliPai](https://github.com/jay3-yy/BiliPai) | 原生、纯净、可扩展 —— 重新定义你的 B 站体验 | 5587 | +0 | 467 |
-
-| 17 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | A feature-rich Shizuku fork with improved setup, reliability | 2960 | +0 | 94 |
+| 13 | [Ackites/Nrfr](https://github.com/Ackites/Nrfr) | 🌍 免 Root 的 SIM 卡国家码修改工具 | 解决国际漫游时的兼容性问题，帮助使用海外 SIM 卡获得更好的本地化 | 10017 | +0 | 735 |
 
 
 
@@ -408,39 +410,41 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | An Open Source YouTube app for privacy | 22650 | +0 | 1627 |
+| 1 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | An Open Source YouTube app for privacy | 22704 | +0 | 1642 |
 
-| 2 | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | 📚 The open-source, offline-first Notion, Obsidian &amp; Conf | 4000 | +0 | 303 |
+| 2 | [RikkaApps/websites](https://github.com/RikkaApps/websites) | Websites for Rikka apps. | 488 | +0 | 80677 |
 
-| 3 | [RikkaApps/websites](https://github.com/RikkaApps/websites) | Websites for Rikka apps. | 485 | +0 | 79282 |
+| 3 | [advplyr/audiobookshelf-app](https://github.com/advplyr/audiobookshelf-app) | Mobile application for Audiobookshelf | 2877 | +0 | 527 |
 
-| 4 | [lissy93/dashy](https://github.com/lissy93/dashy) | 🚀 A self-hostable personal dashboard built for you. Includes | 27165 | +0 | 1985 |
+| 4 | [lissy93/dashy](https://github.com/lissy93/dashy) | 🚀 A self-hostable personal dashboard built for you. Includes | 27211 | +0 | 1990 |
 
-| 5 | [frappe/helpdesk](https://github.com/frappe/helpdesk) | Modern, Streamlined, Free and Open Source Customer Service S | 3532 | +0 | 1047 |
+| 5 | [DependencyTrack/frontend](https://github.com/DependencyTrack/frontend) | Frontend UI for Dependency-Track | 189 | +0 | 295 |
 
-| 6 | [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar) | 开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackov | 25364 | +0 | 3073 |
+| 6 | [wu529778790/panhub.shenzjd.com](https://github.com/wu529778790/panhub.shenzjd.com) | PanHub 网盘聚合搜索 · Netdisk Search Aggregator。一个搜索框聚合夸克/阿里云盘/百度/ | 1944 | +0 | 767 |
 
-| 7 | [AutomaApp/automa](https://github.com/AutomaApp/automa) | A browser extension for automating your browser by connectin | 21731 | +0 | 2336 |
+| 7 | [hslr-s/sun-panel](https://github.com/hslr-s/sun-panel) | A server, NAS navigation panel, Homepage, browser homepage.  | 5446 | +0 | 633 |
 
-| 8 | [frappe/crm](https://github.com/frappe/crm) | Fully featured, open source CRM | 4090 | +0 | 1663 |
+| 8 | [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar) | 开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackov | 25460 | +0 | 3087 |
 
-| 9 | [Hunlongyu/ZY-Player](https://github.com/Hunlongyu/ZY-Player) | ▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞 | 14518 | +0 | 2222 |
+| 9 | [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) | Collection of handy online tools for developers, with great  | 41494 | +0 | 5642 |
 
-| 10 | [kodadot/nft-gallery](https://github.com/kodadot/nft-gallery) | Generative Art Marketplace | 687 | +0 | 357 |
+| 10 | [ruxailab/RUXAILAB](https://github.com/ruxailab/RUXAILAB) | RUXAILAB - The Remote User eXperience Artificial Intelligenc | 199 | +0 | 406 |
 
-| 11 | [inovector/mixpost](https://github.com/inovector/mixpost) | 📅 Schedule, 📢 publish, and ⚡ manage your social media conten | 3997 | +0 | 613 |
+| 11 | [tranxuanthang/lrcget](https://github.com/tranxuanthang/lrcget) | Utility for mass-downloading LRC synced lyrics for your offl | 3466 | +0 | 134 |
 
-| 12 | [hslr-s/sun-panel](https://github.com/hslr-s/sun-panel) | A server, NAS navigation panel, Homepage, browser homepage.  | 5431 | +0 | 628 |
+| 12 | [frappe/helpdesk](https://github.com/frappe/helpdesk) | Modern, Streamlined, Free and Open Source Customer Service S | 3545 | +0 | 1060 |
 
-| 13 | [tranxuanthang/lrcget](https://github.com/tranxuanthang/lrcget) | Utility for mass-downloading LRC synced lyrics for your offl | 3437 | +0 | 131 |
+| 13 | [Hunlongyu/ZY-Player](https://github.com/Hunlongyu/ZY-Player) | ▶️ 跨平台桌面端视频资源播放器.简洁无广告.免费高颜值. 🎞 | 14517 | +0 | 2220 |
 
-| 14 | [Daymychen/art-design-pro](https://github.com/Daymychen/art-design-pro) | A Vue 3 admin dashboard template using Vite + TypeScript + E | 6046 | +0 | 1132 |
+| 14 | [cfw-guide/ios.cfw.guide](https://github.com/cfw-guide/ios.cfw.guide) | A complete iOS modding guide, from stock to jailbroken. | 798 | +0 | 275 |
 
-| 15 | [OpenListTeam/OpenList-Desktop](https://github.com/OpenListTeam/OpenList-Desktop) | A desktop application for OpenList | 1614 | +0 | 80 |
+| 15 | [DavidHDev/vue-bits](https://github.com/DavidHDev/vue-bits) | An open source collection of animated, interactive &amp; ful | 4715 | +0 | 188 |
 
-| 16 | [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) | Open Public Domain Exercise Dataset in JSON format, over 800 | 2231 | +0 | 546 |
+| 16 | [fluidd-core/fluidd](https://github.com/fluidd-core/fluidd) | Fluidd, the klipper UI. | 1861 | +0 | 635 |
 
-| 17 | [cfw-guide/ios.cfw.guide](https://github.com/cfw-guide/ios.cfw.guide) | A complete iOS modding guide, from stock to jailbroken. | 793 | +0 | 270 |
+| 17 | [yangzongzhuan/RuoYi-Vue3](https://github.com/yangzongzhuan/RuoYi-Vue3) | 🎉 (RuoYi)官方仓库 基于SpringBoot，Spring Security，JWT，Vue3 &amp; Vi | 6821 | +0 | 2515 |
+
+| 18 | [wux1an/wxapkg](https://github.com/wux1an/wxapkg) | 跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具 | 4477 | +0 | 933 |
 
 
 
@@ -448,11 +452,7 @@
 ## React
 
 
-| # | 项目 | 描述 | Stars | Today Stars | Forks |
-|---|------|------|-------|-------------|-------|
-
-| 1 | [bruhautomation/ESP-MQTT-JSON-Digital-LEDs](https://github.com/bruhautomation/ESP-MQTT-JSON-Digital-LEDs) | (OBSOLETE) ESP8266 MQTT JSON Digital LEDs for Home Assistant | 510 | +0 | 261 |
-
+_(本周该语言没有 trending 数据)_
 
 
 
@@ -462,31 +462,25 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [Vinpink2/June-Ultra](https://github.com/Vinpink2/June-Ultra) | (Official) Repository. | 754 | +0 | 2136 |
+| 1 | [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) | - | 1952 | +0 | 1327 |
 
-| 2 | [redhat-openshift-ecosystem/community-operators-prod](https://github.com/redhat-openshift-ecosystem/community-operators-prod) | community-operators metadata backing OpenShift OperatorHub | 142 | +0 | 684 |
+| 2 | [jaywcjlove/reference](https://github.com/jaywcjlove/reference) | 面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效 | 15254 | +0 | 2215 |
 
-| 3 | [redhat-openshift-ecosystem/certified-operators](https://github.com/redhat-openshift-ecosystem/certified-operators) | Production catalog for Red Hat Certified Operator Bundles | 89 | +0 | 694 |
+| 3 | [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | Self-Hosting Guide. Learn all about locally hosting (on prem | 23810 | +0 | 1177 |
 
-| 4 | [TristanCage/CypherX](https://github.com/TristanCage/CypherX) | CypherX Repository | 292 | +0 | 798 |
+| 4 | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | ✅ The Node.js best practices list (July 2026) | 105813 | +0 | 10706 |
 
-| 5 | [piyushsachdeva/CKA-2024](https://github.com/piyushsachdeva/CKA-2024) | This repository contains the notes and code snippets of the  | 1235 | +0 | 2047 |
+| 5 | [render-examples/mysql](https://github.com/render-examples/mysql) | MySQL 8.0 and 5.7 on Render | 46 | +0 | 1246 |
 
-| 6 | [render-examples/mysql](https://github.com/render-examples/mysql) | MySQL 8.0 and 5.7 on Render | 46 | +0 | 1232 |
+| 6 | [kubernetes-sigs/contributor-playground](https://github.com/kubernetes-sigs/contributor-playground) | - | 299 | +0 | 2206 |
 
-| 7 | [vulhub/vulhub](https://github.com/vulhub/vulhub) | Pre-Built Vulnerable Environments Based on Docker-Compose | 21563 | +0 | 4820 |
+| 7 | [datawhalechina/vibe-vibe](https://github.com/datawhalechina/vibe-vibe) | AI for All: The First Systematic Vibe Coding Tutorial | From | 6316 | +0 | 505 |
 
-| 8 | [Dark-Xploit/CypherX](https://github.com/Dark-Xploit/CypherX) | 𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔. | 2981 | +0 | 7840 |
+| 8 | [vulhub/vulhub](https://github.com/vulhub/vulhub) | Pre-Built Vulnerable Environments Based on Docker-Compose | 21583 | +0 | 4818 |
 
-| 9 | [autowarefoundation/autoware](https://github.com/autowarefoundation/autoware) | Autoware - the world's leading open-source software project  | 12302 | +0 | 3757 |
+| 9 | [Dark-Xploit/CypherX](https://github.com/Dark-Xploit/CypherX) | 𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔. | 2981 | +0 | 7841 |
 
-| 10 | [aws-amplify/amplify-hosting](https://github.com/aws-amplify/amplify-hosting) | AWS Amplify Hosting provides a Git-based workflow for deploy | 479 | +0 | 122 |
-
-| 11 | [kubernetes-sigs/contributor-playground](https://github.com/kubernetes-sigs/contributor-playground) | - | 299 | +0 | 2202 |
-
-| 12 | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | ✅ The Node.js best practices list (July 2026) | 105806 | +0 | 10708 |
-
-| 13 | [zoltanctoth/dbt-student-repo](https://github.com/zoltanctoth/dbt-student-repo) | Starter Repository for the Complete dbt Bootcamp Zero to Her | 29 | +0 | 4063 |
+| 10 | [autowarefoundation/autoware](https://github.com/autowarefoundation/autoware) | Autoware - the world's leading open-source software project  | 12316 | +0 | 3755 |
 
 
 
@@ -497,43 +491,41 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework &amp; software development metho | 334058 | +0 | 29953 |
+| 1 | [wondelai/skills](https://github.com/wondelai/skills) | Wondel.ai Agent Skills — Business, Marketing, UX &amp; Codin | 3433 | +0 | 339 |
 
-| 2 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Avoid common App Store and Google Play rejections. Open play | 11365 | +0 | 963 |
+| 2 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning with Files (PWF) is a Markdown planning skill for A | 28566 | +0 | 2357 |
 
-| 3 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Teach your agent to use Obsidian and open formats including  | 56881 | +0 | 4010 |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director | 346803 | +0 | 29459 |
 
-| 4 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | A complete AI agency at your fingertips - From frontend wiza | 173429 | +0 | 28374 |
+| 4 | [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | - | 2164 | +0 | 238 |
 
-| 5 | [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) | OSINT &amp; recon toolkit // 100+ tools, one-command install | 4433 | +0 | 708 |
+| 5 | [dockur/macos](https://github.com/dockur/macos) | macOS inside a Docker container. | 22111 | +0 | 1169 |
 
-| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents director | 341453 | +0 | 28984 |
+| 6 | [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) | OSINT &amp; recon toolkit // 100+ tools, one-command install | 4665 | +0 | 750 |
 
-| 7 | [wondelai/skills](https://github.com/wondelai/skills) | Wondel.ai Agent Skills — Business, Marketing, UX &amp; Codin | 3089 | +0 | 303 |
+| 7 | [jqssun/android-titanium-browser](https://github.com/jqssun/android-titanium-browser) | Secure open-source Android browser with support for extensio | 3472 | +0 | 216 |
 
-| 8 | [PrismML-Eng/Bonsai-demo](https://github.com/PrismML-Eng/Bonsai-demo) | Bonsai Demo | 3764 | +0 | 444 |
+| 8 | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | Agent Skills for optimizing web quality based on Lighthouse  | 3282 | +0 | 279 |
 
-| 9 | [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern &amp; Opinionated Linux | 48227 | +0 | 6523 |
+| 9 | [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) | An open-source Android app to let you browse YouTube and oth | 7461 | +0 | 283 |
 
-| 10 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精 | 2598 | +0 | 253 |
+| 10 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | A complete AI agency at your fingertips - From frontend wiza | 175360 | +0 | 28676 |
 
-| 11 | [cloudflare/skills](https://github.com/cloudflare/skills) | Skills for teaching agents how to build on Cloudflare. | 3609 | +0 | 386 |
+| 11 | [derekross/omamobile](https://github.com/derekross/omamobile) | Omamobile: an independent community project running Omarchy  | 871 | +0 | 206 |
 
-| 12 | [orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift) | Brainstorm, compare approaches, and agree on a plan and what | 702 | +0 | 51 |
+| 12 | [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) | Xray、Tuic、hysteria2、sing-box 八合一一键脚本 | 22680 | +0 | 5559 |
 
-| 13 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) | A Simplified, Focused and Open NAS OS_ | 3223 | +0 | 134 |
+| 13 | [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern &amp; Opinionated Linux | 48562 | +0 | 6673 |
 
-| 14 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | Claude skills for SEO audits, keyword research, rank trackin | 11697 | +0 | 416 |
+| 14 | [termux/termux-packages](https://github.com/termux/termux-packages) | A package build system for Termux. | 17582 | +0 | 4634 |
 
-| 15 | [docker-mailserver/docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Production-ready fullstack but simple mail server running in | 19800 | +0 | 2139 |
+| 15 | [bioconda/bioconda-recipes](https://github.com/bioconda/bioconda-recipes) | Conda recipes for the bioconda channel. | 1891 | +0 | 4325 |
 
-| 16 | [super-linter/super-linter](https://github.com/super-linter/super-linter) | Combination of multiple linters to run as a GitHub Action or | 10694 | +0 | 1083 |
+| 16 | [omacom/omarchy-pkgs](https://github.com/omacom/omarchy-pkgs) | - | 180 | +0 | 668 |
 
-| 17 | [edoardottt/awesome-hacker-search-engines](https://github.com/edoardottt/awesome-hacker-search-engines) | A curated list of awesome search engines useful during Penet | 11613 | +0 | 1154 |
+| 17 | [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) | Talk to one agent. Ship with a crew. | 9632 | +0 | 2900 |
 
-| 18 | [tw93/Mole](https://github.com/tw93/Mole) | 🐹 Open-source Mac and PC cleaner. Keep your machine clean, l | 77423 | +0 | 2819 |
-
-| 19 | [MichaIng/DietPi](https://github.com/MichaIng/DietPi) | Lightweight justice for your single-board computer! | 6498 | +0 | 781 |
+| 18 | [actionbook/rust-skills](https://github.com/actionbook/rust-skills) | Rust Developer AI Assistance System — Meta-Problem-Driven Kn | 1772 | +0 | 123 |
 
 
 
@@ -544,31 +536,35 @@
 | # | 项目 | 描述 | Stars | Today Stars | Forks |
 |---|------|------|-------|-------------|-------|
 
-| 1 | [madler/zlib](https://github.com/madler/zlib) | A massively spiffy yet delicately unobtrusive compression li | 7339 | +0 | 2936 |
+| 1 | [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) | Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Project | 680 | +0 | 104 |
 
-| 2 | [meta/zstd](https://github.com/meta/zstd) | Zstandard - Fast real-time compression algorithm | 28512 | +0 | 2738 |
+| 2 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into loca | 2322 | +0 | 207 |
 
-| 3 | [daijro/camoufox](https://github.com/daijro/camoufox) | 🦊 Anti-detect browser | 14248 | +0 | 1268 |
+| 3 | [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) | Open source SDK to build Muse gadgets | 3208 | +0 | 781 |
 
-| 4 | [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware) | Flipper Zero firmware source code | 17119 | +0 | 3581 |
+| 4 | [micropython/micropython](https://github.com/micropython/micropython) | MicroPython - a lean and efficient Python implementation for | 22354 | +0 | 9118 |
 
-| 5 | [curl/curl](https://github.com/curl/curl) | A command line tool and library for transferring data with U | 43841 | +0 | 7582 |
+| 5 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | This repository is a mirror of https://git.openwrt.org/openw | 29655 | +0 | 13682 |
 
-| 6 | [karpathy/llama2.c](https://github.com/karpathy/llama2.c) | Inference Llama 2 in one file of pure C | 20525 | +0 | 2698 |
+| 6 | [madler/zlib](https://github.com/madler/zlib) | A massively spiffy yet delicately unobtrusive compression li | 7390 | +0 | 2947 |
 
-| 7 | [nginx/nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | 34421 | +0 | 8741 |
+| 7 | [jqlang/jq](https://github.com/jqlang/jq) | Command-line JSON processor | 36650 | +0 | 2225 |
 
-| 8 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | 156760 | +0 | 14361 |
+| 8 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | A flexible distributed key-value database that is optimized  | 28125 | +0 | 1554 |
 
-| 9 | [86Box/86Box](https://github.com/86Box/86Box) | Emulator of x86-based machines. | 5066 | +0 | 664 |
+| 9 | [stackia/rtp2httpd](https://github.com/stackia/rtp2httpd) | Multicast RTP/RTSP to Unicast HTTP stream converter, with bu | 2804 | +0 | 428 |
 
-| 10 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Microsoft PowerToys is a collection of utilities that superc | 141864 | +0 | 8780 |
+| 10 | [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | - | 2611 | +0 | 418 |
 
-| 11 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Local code intelligence for developers and AI agents. Connec | 49716 | +0 | 4180 |
+| 11 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | 🚀 Truly open-source AI avatar(digital human) toolkit for off | 16801 | +0 | 2883 |
 
-| 12 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | C library for prototyping and experimenting with quantum-res | 3208 | +0 | 829 |
+| 12 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | ehviewer，用爱发电，快乐前行 | 30453 | +0 | 815 |
 
-| 13 | [openzfs/zfs](https://github.com/openzfs/zfs) | OpenZFS on Linux and FreeBSD | 12614 | +0 | 2118 |
+| 13 | [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux) | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the | 1125 | +0 | 181 |
+
+| 14 | [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) | Streamline Integration Framework | 1608 | +0 | 197 |
+
+| 15 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | 157481 | +0 | 14438 |
 
 
 
